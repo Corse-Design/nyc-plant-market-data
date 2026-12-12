@@ -1,49 +1,74 @@
 {
-  "season": "2026",
-  "publishedAt": "2026-10-11T12:44:57.755Z",
+  "season": "2027",
+  "publishedAt": "2026-12-12T11:24:10.267Z",
   "marketDates": [
     {
-      "id": "2026-04-19",
-      "label": "Apr 19",
-      "full": "April 19, 2026",
+      "id": "2027-04-25",
+      "label": "Apr 25",
+      "full": "April 25, 2027",
       "special": false
     },
     {
-      "id": "2026-05-31",
-      "label": "May 31",
-      "full": "May 31, 2026",
+      "id": "2027-05-16",
+      "label": "May 16",
+      "full": "May 16, 2027",
       "special": false
     },
     {
-      "id": "2026-06-21",
-      "label": "Jun 21",
-      "full": "June 21, 2026",
+      "id": "2027-05-30",
+      "label": "May 30",
+      "full": "May 30, 2027",
       "special": false
     },
     {
-      "id": "2026-07-19",
-      "label": "Jul 19",
-      "full": "July 19, 2026",
+      "id": "2027-06-27",
+      "label": "Jun 27",
+      "full": "June 27, 2027",
       "special": false
     },
     {
-      "id": "2026-08-23",
-      "label": "Aug 23",
-      "full": "August 23, 2026",
+      "id": "2027-07-18",
+      "label": "Jul 18",
+      "full": "July 18, 2027",
+      "special": false
+    },
+    {
+      "id": "2027-08-08",
+      "label": "Aug 8",
+      "full": "August 8, 2027",
+      "special": false
+    },
+    {
+      "id": "2027-08-29",
+      "label": "Aug 29",
+      "full": "August 29, 2027",
       "special": true,
-      "specialLabel": "🌵 Succulent Show + NYCSS"
+      "specialLabel": "🌵 Plant Market + Cactus & Succulent Show by NYCSS"
     },
     {
-      "id": "2026-09-27",
-      "label": "Sep 27",
-      "full": "September 27, 2026",
+      "id": "2027-09-19",
+      "label": "Sep 19",
+      "full": "September 19, 2027",
       "special": false
     },
     {
-      "id": "2026-10-18",
-      "label": "Oct 18",
-      "full": "October 18, 2026",
+      "id": "2027-10-10",
+      "label": "Oct 10",
+      "full": "October 10, 2027",
       "special": false
+    },
+    {
+      "id": "2027-10-31",
+      "label": "Oct 31",
+      "full": "October 31, 2027",
+      "special": false
+    },
+    {
+      "id": "2027-12-13",
+      "label": "Dec (TBD)",
+      "full": "December 2027 (TBD)",
+      "special": true,
+      "specialLabel": "🎄 Holiday Plant Market"
     }
   ],
   "vendors": [
@@ -56,474 +81,108 @@
         "houseplants",
         "accessories"
       ],
-      "products": "Ceramic planters, rare cacti",
+      "products": "Cactus, Succulents, Caudiciforms, Handmade Pottery ",
       "dates": [
         "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "I am based in Queens and want to represent local and handmade ceramics for the plant community in NYC. I believe my ceramics have a unique and distinctive style that elevates the plants they are meant to hold."
-    },
-    {
-      "businessName": "Ken's Corner 7",
-      "contactName": "Ken Ip",
-      "socialMedia": "https://youtu.be/4igPtmmxnuE",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "kits"
-      ],
-      "products": "Houseplants, aquaponics kits",
-      "dates": [
-        "2026-05-31",
-        "2026-06-21"
-      ],
-      "spaceType": "one",
-      "bio": "I am a plant and fish person. This combination of plant and fish together is not hard. I want to share this with other people that if I can do it they can too."
-    },
-    {
-      "businessName": "Garden of Grace by Plantae Val.",
-      "contactName": "Valerie Smith",
-      "socialMedia": "https://www.instagram.com/plantie_val_21/",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Hoyas and rare houseplants",
-      "dates": [
-        "2026-06-21",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "sharing",
-      "bio": "As a Facebook Marketplace seller, I am looking to grow my business and my exposure in the NYC plant community."
-    },
-    {
-      "businessName": "Ophelia Li",
-      "contactName": "Ophelia Li",
-      "socialMedia": "https://www.instagram.com/ophe0711/",
-      "website": "",
-      "categories": [
-        "accessories",
-        "growing_media"
-      ],
-      "products": "Accessories, growing media",
-      "dates": [
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Connect with people who have the same interest and make friends."
-    },
-    {
-      "businessName": "Moonstone & Mulberry",
-      "contactName": "Kim Gros",
-      "socialMedia": "https://www.moonstoneandmulberry.com",
-      "website": "https://moonstoneandmulberry.com/",
-      "categories": [
-        "herbal"
-      ],
-      "products": "Herbal products",
-      "dates": [
-        "2026-06-21",
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "I'm a local small business and my entire life revolves around plants. I'd love to reach new people who already love plants and who might be interested in herbalism."
-    },
-    {
-      "businessName": "Urban Plant NYC",
-      "contactName": "Brian Ruan",
-      "socialMedia": "https://www.instagram.com/urban_plant_nyc/",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Rare tropical houseplants",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
+        "2026-05-24",
         "2026-06-21",
         "2026-07-19",
         "2026-08-23",
-        "2026-10-18"
+        "2026-09-27",
+        "2026-10-18",
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31",
+        "2027-12-13"
       ],
       "spaceType": "two",
-      "bio": ""
-    },
-    {
-      "businessName": "Emotional Support Plants",
-      "contactName": "Yuliya Obraztsova",
-      "socialMedia": "https://www.instagram.com/Emotionalsupportplants_",
-      "website": "https://emotionalsupportplants.com/",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Houseplants and accessories",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "Expand my craft and meet new like-minded people with cool plants."
-    },
-    {
-      "businessName": "Manhattan Orchid Society",
-      "contactName": "Amy Ohe",
-      "socialMedia": "https://www.instagram.com/manhattanorchidsociety/",
-      "website": "https://www.manhattanorchid.org/",
-      "categories": [
-        "society",
-        "houseplants"
-      ],
-      "products": "Orchid society, education",
-      "dates": [
-        "2026-04-19",
-        "2026-08-23",
-        "2026-05-31",
-        "2026-10-18"
-      ],
-      "spaceType": "community",
-      "bio": "Outreach and membership growth for the orchid society."
+      "bio": "I love introducing people to plants they've never seen before and hopefully they will pick one of my pots to go with it."
     },
     {
       "businessName": "GrowinShade Plant Shop",
       "contactName": "Kandice Rogers",
       "socialMedia": "https://www.instagram.com/growinshade",
-      "website": "https://growinshade.com/",
+      "website": "",
       "categories": [
         "houseplants",
         "accessories",
         "growing_media"
       ],
-      "products": "Shade houseplants, accessories",
+      "products": "Variety of indoor plants, decorative pots, handmade trellises, soil, macrame, watering cans",
       "dates": [
+        "2026-05-24",
         "2026-07-19",
-        "2026-06-21",
-        "2026-08-23",
-        "2026-10-18"
+        "2026-09-27",
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31",
+        "2027-12-13"
       ],
       "spaceType": "one",
       "bio": "Interested in being part of the plant community and sharing our passion for plants and design."
     },
     {
-      "businessName": "LESCSS",
-      "contactName": "Zack Repko",
-      "socialMedia": "https://www.instagram.com/les.css/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "growing_media",
-        "society"
-      ],
-      "products": "Houseplants, accessories, media",
-      "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "To help foster the community of plant-growers in the city and to reconnect people to the physical world."
-    },
-    {
       "businessName": "Thevivero",
       "contactName": "Kevin Low",
       "socialMedia": "https://www.etsy.com/shop/TheVivero",
-      "website": "https://www.etsy.com/shop/TheVivero",
+      "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Anthuriums",
+      "products": "Own Anthurium Hybrids, Monsteras, Philodendrons",
       "dates": [
         "2026-04-19",
-        "2026-05-31",
+        "2026-05-24",
         "2026-06-21",
         "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31",
+        "2027-12-13"
       ],
       "spaceType": "one",
       "bio": "I want to be able to share my own anthurium hybrid creations while also sharing my love for plants!"
     },
     {
-      "businessName": "Soilmates.Nyc",
-      "contactName": "Stephanie Mendoza",
-      "socialMedia": "https://www.instagram.com/soilmates.nyc",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Houseplants",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-07-19"
-      ],
-      "spaceType": "one",
-      "bio": "Bring joy through plants."
-    },
-    {
-      "businessName": "MiaOasis",
-      "contactName": "Wei Guo",
-      "socialMedia": "https://www.instagram.com/wei_miaoasis/",
-      "website": "https://miaoasis.com/",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Houseplants, accessories",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": ""
-    },
-    {
-      "businessName": "NY Cactus and Succulent Society",
-      "contactName": "Nathan Marchack",
-      "socialMedia": "https://www.instagram.com/nycsucculent",
-      "website": "https://www.nycss.org/",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "society"
-      ],
-      "products": "Cacti, succulents, accessories",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "As an entirely volunteer-based community organization, we are excited for this opportunity to share our members' passions and growing skills related to cacti and succulents with more of the NYC population. We also look forward to meeting more local growers and contributing to this wonderful event!"
-    },
-    {
-      "businessName": "Rockaway Botanica",
-      "contactName": "Leah Williams Anicet",
-      "socialMedia": "https://www.instagram.com/rockawaybotanica",
-      "website": "https://rockawaybotanica.com/",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "growing_media",
-        "kits"
-      ],
-      "products": "Houseplants, accessories, media, kits",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Rockaway Botanica was created to make plant collecting feel intentional, elevated, and accessible. I believe urban greening is not just about selling plants — it's about helping people reconnect with nature in a way that feels personal and sustainable. As someone born in Trinidad and now building my plant business in New York, plants have always represented culture, care, and community to me. NYC Plant Market aligns beautifully with my mission: to transform everyday spaces into living sanctuaries and to connect with fellow plant lovers across the city."
-    },
-    {
-      "businessName": "Treestar",
-      "contactName": "Jose Alvarez",
-      "socialMedia": "https://www.instagram.com/treestar.nyc/",
-      "website": "https://treestarnyc.com",
-      "categories": [
-        "other"
-      ],
-      "products": "Natural soaps, candles",
-      "dates": [
-        "2026-04-19"
-      ],
-      "spaceType": "one",
-      "bio": "We'd love the opportunity to share our natural soaps with the NY Plant Market community! All of our soaps are made from plant oils, our candles are made from soy wax, and each purchase helps plant one tree with a donation to onetreeplanted.org. Together we can keep people clean and keep the earth green."
-    },
-    {
-      "businessName": "Plantstop US",
-      "contactName": "Fnu Untung",
-      "socialMedia": "https://www.instagram.com/plantstop.us",
-      "website": "https://plantstop.us/",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Rare Indonesian houseplants",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Plantstop US is more than just a plant seller — we are passionate about bringing rare, unique, and endemic Indonesian plants directly to the local community in New Jersey and surrounding areas. As a US-based plant business, we focus on providing carefully selected tropical plants that are not commonly found in the market."
-    },
-    {
-      "businessName": "Not Your Average Sansevieria",
-      "contactName": "Leslie Patton",
-      "socialMedia": "https://www.facebook.com/lottaluvdesigns/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "art_merch"
-      ],
-      "products": "Sansevierias, merch",
-      "dates": [
-        "2026-04-19",
-        "2026-08-23",
-        "2026-07-19"
-      ],
-      "spaceType": "two",
-      "bio": "We offer a wide variety of sansevieria that we would love to share with the NYC community and are excited to be part of this new event!"
-    },
-    {
-      "businessName": "HerbanGarden.Eco",
-      "contactName": "Jocelyn Perez Blanco",
-      "socialMedia": "https://www.facebook.com/Herbangarden.eco",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "growing_media",
-        "kits",
-        "society"
-      ],
-      "products": "Houseplants, accessories, media, kits",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19"
-      ],
-      "spaceType": "one",
-      "bio": "My world revolves around plants, and I love connecting people to nature through my work. It brings me joy to introduce folks to keeping houseplants and the multitude of ways that you can do so. I was also born and raised in LIC, and it would be a great opportunity for a small business to be more visible to our local community and to network with other vendors."
-    },
-    {
-      "businessName": "Lorimer X TechnTendril",
-      "contactName": "Leyla Collins",
-      "socialMedia": "https://www.instagram.com/techntendril",
-      "website": "https://techntendril.com/",
-      "categories": [
-        "houseplants",
-        "growing_media",
-        "kits"
-      ],
-      "products": "Houseplants, media, kits",
-      "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "A wonderful chance to not only get our business out to more people, but to also have a better chance to educate people about terrarium building and the interesting world of bio-active structures, as well as omnivorous plants."
-    },
-    {
-      "businessName": "Vinnabop",
-      "contactName": "Emily Jeffery",
-      "socialMedia": "https://www.instagram.com/vinnabop",
-      "website": "https://vinnabop.com/",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Houseplants, accessories",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "I love plants and I love New York. I work in health care but my passion is my small plant business which I refer to as my mental health therapy. My sister lives in Brooklyn and works as a teacher in special education and we often do rare plant sales together across PA, NY, and NJ which is an awesome way to bond and share our hobby and business."
-    },
-    {
-      "businessName": "Mark Womack Pottery",
-      "contactName": "Mark Womack",
-      "socialMedia": "https://www.instagram.com/markwomackpottery",
-      "website": "https://markwomackpottery.com/",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Succulent-focused ceramics",
-      "dates": [
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "Not sure. Need more info."
-    },
-    {
-      "businessName": "All Things Grow",
-      "contactName": "Stu Sherman",
-      "socialMedia": "https://allthingsgrow.net/",
-      "website": "https://allthingsgrow.net",
-      "categories": [
-        "houseplants",
-        "garden",
-        "accessories",
-        "growing_media",
-        "kits"
-      ],
-      "products": "Full garden & plant supplies",
-      "dates": [
-        "2026-06-21"
-      ],
-      "spaceType": "one",
-      "bio": "Looking for opportunity to expand our brand reach and sell products."
-    },
-    {
       "businessName": "The Plant Queen LLC",
       "contactName": "Mayra Flores",
-      "socialMedia": "https://www.instagram.com/theplantqueenllc",
-      "website": "https://plantqueen.com/",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "growing_media"
-      ],
-      "products": "Houseplants, accessories, media",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-10-18",
-        "2026-06-21"
-      ],
-      "spaceType": "two",
-      "bio": "I'm all about spreading love through plants and promoting local businesses and entrepreneurs! I grow everything myself, I make my own mix, pot everything up in my custom cups and provide great customer service. This is my passion! I want to continue to expand my traveling vendor experiences!"
-    },
-    {
-      "businessName": "Becs Buds",
-      "contactName": "Rebecca Robb",
-      "socialMedia": "https://Instagram.com/becs_buds_/",
+      "socialMedia": "www.instagram.com/theplantqueenllc",
       "website": "",
       "categories": [
-        "garden",
-        "accessories"
+        "houseplants"
       ],
-      "products": "Garden plants, accessories",
+      "products": "HOYAS! ",
       "dates": [
-        "2026-06-21",
-        "2026-07-19",
-        "2026-10-18"
+        "2026-04-19",
+        "2027-05-16",
+        "2027-06-27",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-12-13"
       ],
-      "spaceType": "one",
-      "bio": "I have been cultivating my collection over the last 5 years and have loved every step of the journey. My hope is to grow my network with other passionate vendors and be able to provide a diverse selection of rare houseplants to other enthusiasts!"
+      "spaceType": "two",
+      "bio": "You guys opened your arms and let us in. We had an absolute blast every event. The people. The variety. The energy. The passion. Its what I love and hope to see you all again!"
     },
     {
       "businessName": "That One Dude's Plants",
@@ -535,543 +194,371 @@
         "accessories",
         "growing_media"
       ],
-      "products": "Carnivorous plants, accessories",
+      "products": "Pinguiculas, Venus Flytraps, Drosera (Sundews), carnivorous plant substrate, Cork Bark arrangements",
       "dates": [
+        "2026-09-27",
         "2026-10-18",
-        "2026-07-19",
-        "2026-08-23"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31",
+        "2027-12-13"
       ],
       "spaceType": "one",
       "bio": "I want to see local interest in carnivorous plants and get an opportunity to show people my plants."
     },
     {
-      "businessName": "KickingDirt ExoticPlants",
-      "contactName": "Ungkun C",
-      "socialMedia": "https://www.instagram.com/kicking.dirt",
+      "businessName": "Printing4plants",
+      "contactName": "Jill Ji",
+      "socialMedia": "_maranta_studio_",
+      "website": "",
+      "categories": [
+        "garden",
+        "accessories"
+      ],
+      "products": "I sell customized hand made planters, and design plant+planter as one wholistic art piece",
+      "dates": [
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
+      ],
+      "spaceType": "one",
+      "bio": "I live here locally and love how this market has grown so much last year, definitely want to be part of it as it continues to expand"
+    },
+    {
+      "businessName": "Ishy’s plant",
+      "contactName": "Ishola Alli",
+      "socialMedia": "Isholaalli.com",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Rare & variegated tropicals",
+      "products": "Regular house plants",
       "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18",
-        "2026-04-19"
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "two",
-      "bio": "To share my love for variegated rare and unicorn plants."
+      "bio": "Love the community"
     },
     {
-      "businessName": "Granny Planties",
-      "contactName": "Sarah Vaugeois",
-      "socialMedia": "https://www.instagram.com/vintagegrannyplanties/",
+      "businessName": "Annie's Jungle Shop",
+      "contactName": "Anna Castro",
+      "socialMedia": "Www.instagram.com/anniesjungleshop; www.anniesjungleshop.com",
       "website": "",
       "categories": [
-        "houseplants",
-        "accessories"
+        "houseplants"
       ],
-      "products": "Houseplants, vintage planters",
+      "products": "Scindapsus, Philodendrons, Monstera mainly",
       "dates": [
-        "2026-04-19",
-        "2026-05-31"
-      ],
-      "spaceType": "one",
-      "bio": "I am a Queens-based maker who has been selling at local markets for the last four years. Plants are my passion, and I would love to be part of a plant market happening in my own neighborhood. Knowing that this market will include many plant vendors, I would plan to bring a variety of empty planters to sell as well."
-    },
-    {
-      "businessName": "Hedgefund",
-      "contactName": "Aaron Pecson",
-      "socialMedia": "https://www.instagram.com/hedgefundplants",
-      "website": "https://hedgefundplants.com/",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Houseplants, accessories",
-      "dates": [
-        "2026-04-19",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-06-21"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10"
       ],
       "spaceType": "two",
-      "bio": "Because I want to support my big daddy plant market boss so we can get rich together."
+      "bio": "Because its NY!  I grew up 15 min from NY I love the energy to me - it is local.  Oh and of course plants! I get to join two beautiful things together!  On top of that, I truly enjoyed the 2026 event.  It just had a great energy and great execution."
     },
     {
-      "businessName": "SparklingVinez",
-      "contactName": "Sherryl Pascual",
-      "socialMedia": "https://www.instagram.com/sparklingvinez",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "other"
-      ],
-      "products": "Houseplants, accessories, crystals",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Love the plant community — most of my plant friends are vending too. Love to share my plants and kokedamas."
-    },
-    {
-      "businessName": "Pollen Basket",
-      "contactName": "Malorie Pangilinan",
-      "socialMedia": "https://www.instagram.com/pollenbasketcafe",
-      "website": "https://www.pollenbasketcafe.com/",
-      "categories": [
-        "food_bev"
-      ],
-      "products": "Baked goods — pollinator themed",
-      "dates": [
-        "2026-06-21",
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "In celebrating pollinators, we also share education about pollinators and ways to aid in their conservation. The best thing any individual can do is to plant native species — even on a balcony or window box! Since this plant market is part of a movement to reconnect NYC with nature, we think this is an amazing fit! We'd love to spread our message to an audience that already loves plants."
-    },
-    {
-      "businessName": "Dre Under the Leaves",
-      "contactName": "Adreanna Halliman",
-      "socialMedia": "https://youtube.com/@dreundertheleaves",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Hoyas, Anthuriums",
-      "dates": [
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "An opportunity to sell and get my name out there as I begin my business."
-    },
-    {
-      "businessName": "QueensNYNativePlants",
-      "contactName": "Edward Felsenthal",
-      "socialMedia": "https://www.instagram.com/native_sphere",
-      "website": "https://queensnynativeplants.com/",
-      "categories": [
-        "garden"
-      ],
-      "products": "A variety of native plants grown from seed. Current list at https://www.queensnynativeplants.com",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21"
-      ],
-      "spaceType": "one",
-      "bio": "I am looking for more locations to serve my customers besides my home and the one farmer's market I sell at now. I have experience selling to city residents with their own unique requirements to plant for rain gardens, tree pits, back yards, fire escapes and rooftops."
-    },
-    {
-      "businessName": "Backyard Farm in Brooklyn",
-      "contactName": "Yoko Morishita",
-      "socialMedia": "https://www.instagram.com/backyard_farm_in_brooklyn",
+      "businessName": "Leila’s Plants",
+      "contactName": "Mariel Acevedo",
+      "socialMedia": "https://www.instagram.com/leilasplants",
       "website": "",
       "categories": [
         "houseplants",
         "accessories"
       ],
-      "products": "Caudex plants/seeds, 3D printed planters",
+      "products": "We offer a curated selection of common and uncommon houseplants such as Dracaena, Aglaonema, Monstera, Philodendron, Peperomia, Trafescantia, Maranta, Calathea/Goeppertia, Begonia, Alocasia, Epipremnum/Pothos, Hoya, Ficus, Anthurium, Money Tree, Snake Plant, Spider Plant, Umbrella Tree, Succulents, Cacti, Fern, and more.",
       "dates": [
-        "2026-08-23"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
-      "spaceType": "one",
-      "bio": "Making space for more plants ;)"
-    },
-    {
-      "businessName": "Jungle Room Plants",
-      "contactName": "Nate Jenswold",
-      "socialMedia": "https://www.instagram.com/jungle_room_plants/",
-      "website": "",
-      "categories": [
-        "other"
-      ],
-      "products": "I am a small plant design & care company! Not sure if it's worth having me at a booth, but I'd love to network with all of the plant lovers in the community.",
-      "dates": [
-        "2026-04-19"
-      ],
-      "spaceType": "one",
-      "bio": "Jungle Room Plants was created from a belief that every New Yorker deserves a little more nature in their everyday life. What started as a mission to brighten one small NYC apartment has grown into helping homes and offices across the city feel more alive through thoughtful plant design and care.\n\nWe’re excited to be part of NY Plant Market because it brings together the exact community we love - local growers, plant enthusiasts, and people who simply want to make their spaces greener. Being part of a movement that reconnects New Yorkers with nature feels deeply aligned with our purpose, and we’re grateful to help make the city a little greener, one space at a time."
-    },
-    {
-      "businessName": "Nena’s Garden",
-      "contactName": "María José Araujo",
-      "socialMedia": "",
-      "website": "https://nenasgarden.square.site/",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Cement planters, 3D Printed planters, resin planters, \nSucculents, cactus, bamboos",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-09-27",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "We would love to be part of the NY Plant Market because we create fun planters that make caring for a plant a beautiful activity—and we would love for people to be able to have this experience."
-    },
-    {
-      "businessName": "Wilefire Leather",
-      "contactName": "Wiley Davis",
-      "socialMedia": "https://www.instagram.com/fireflylandscapenyc",
-      "website": "https://firefly-landscape.com/",
-      "categories": [
-        "accessories"
-      ],
-      "products": "I am a leatherworker and landscaper making leather plant and garden accessories like tooled pruners holsters, garden knife sheaths, plant hangers and monstera leaf earrings.",
-      "dates": [
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "As a grower, landscaper and houseplant collector in NYC, it feels special to be a part of this market! The work I create is unique and I'd like to be a part of a broader plant community in the city. I'd also be excited to connect with and support other vendors and their work."
-    },
-    {
-      "businessName": "Birdhouse Tropicals",
-      "contactName": "Sunny Chapman",
-      "socialMedia": "https://www.instagram.com/birdhousetropicals",
-      "website": "https://www.etsy.com/shop/BirdhouseTropicals",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "I sell mostly Epis, specializing in Japanese Teruno Pothos such as: Colorado Constellation, Poonsin, Shalala, Lima Compacta, Amazon, Victory/Camouflage, Omelette, Green Scratch, Cast, Valencia, Himiko, Carnival, etc",
-      "dates": [
-        "2026-04-19",
-        "2026-10-18",
-        "2026-05-31"
-      ],
-      "spaceType": "one",
-      "bio": "To reach new customers"
+      "spaceType": "two",
+      "bio": "We participated in NY Plant Market during the 2026 season and had an amazing time. We love the NYC plant community. Cant wait to be back!"
     },
     {
       "businessName": "Vly Ridge Farm",
       "contactName": "Michael Kelly",
-      "socialMedia": "https://www.instagram.com/vlyridgefarm",
+      "socialMedia": "Instagram: VlyRidgeFarm",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Alocasia, monstera, philodendron, anthurium, epipremnum",
+      "products": "Rare monster, alocasia, and anthurium.",
       "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-08-23",
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10"
       ],
       "spaceType": "two",
-      "bio": "I started tissue culturing and growing plants in the Hudson valley to sell within the NYC metro area. The goal was to provide people in this area access to plants without the bigger markups required when importing everything."
+      "bio": "Because it is my favorite market of the year. It feels like I’m hanging out with friends which is a lot of fun"
     },
     {
-      "businessName": "Petals to the People Farm",
-      "contactName": "Mariah Young-Jones",
-      "socialMedia": "",
-      "website": "https://www.petalstothepeoplefarm.com/",
-      "categories": [
-        "garden"
-      ],
-      "products": "April - heirloom pansy/viola six packs + mason jar bouquets (narcissi, hyacinth, tulips, dutch iris); May - ranunculus and spring flower bouquets; October - dahlia bunches and mini dried flower pumpkins.",
-      "dates": [
-        "2026-04-19"
-      ],
-      "spaceType": "one",
-      "bio": "Petals to the People is a human-scale flower farm focused on regenerative growing practices. 2026 is its first year. I farm on leased land in Princeton, NJ but sell my flowers exclusively to New York City and am based in Brooklyn. I'd love to be a part of the plant market as a way to introduce myself to this community of like-minded plant and flower lovers. I believe I'll bring something a little bit different to the plant market!"
-    },
-    {
-      "businessName": "Ct plant dads",
-      "contactName": "Bryan esguerra",
-      "socialMedia": "",
+      "businessName": "Heeart_Leaf",
+      "contactName": "Emily Park",
+      "socialMedia": "https://www.instagram.com/heeart_leaf?fqnt=MWtxa2V0OGpyNnV4Yg%3D%3D&utm_source=qr",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Anthurium,alocasia,philodendron,peperomia,monstera,pothos,hoyas",
+      "products": "Mainly Hoya rooted cuttings",
       "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "We would love to share our passion for houseplants with other plant enthusiasts"
-    },
-    {
-      "businessName": "Just Wright Elements",
-      "contactName": "Erica Wright",
-      "socialMedia": "https://www.instagram.com/justwrightelements/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Airplants and various plant containers",
-      "dates": [
-        "2026-04-19",
-        "2026-06-21"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-06-27",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-31"
       ],
       "spaceType": "one",
-      "bio": "Introduce plant lovers to airplants and provide customers with care tips"
+      "bio": "I had a great first experience at the last market and I appreciate your help and support. Thank you!"
     },
     {
-      "businessName": "Ishy’s plants",
-      "contactName": "Ishola Alli",
-      "socialMedia": "https://www.isholaalli.com/",
+      "businessName": "Green Witch Tropicals",
+      "contactName": "Julie Antonio",
+      "socialMedia": "https://www.facebook.com/greenwitchtropicals   same handle on all platforms, etsy palmstreet insta tiktok etc",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Monstera, philodendron, pothos, alocasia",
+      "products": "focus on rare and uncommon scindapsus, but i also carry all kinds of uncommon aroids (alocasia, philodendron, monstera, etc) with a few oddballs thrown in for fun. my stock for events is normally about 60% scindapsus 40% everything else",
       "dates": [
-        "2026-05-31",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "To connect with more plant communities"
-    },
-    {
-      "businessName": "PlantPro",
-      "contactName": "Ryan Rinaldi",
-      "socialMedia": "",
-      "website": "",
-      "categories": [
-        "other"
-      ],
-      "products": "Trying to market my product to plant care specialists who want to make $ for taking care of plants.",
-      "dates": [
-        "2026-04-19",
-        "2026-05-31",
-        "2026-06-21",
-        "2026-10-18",
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "Because my product will add to the NYC plant community and help NYC plant owners take care of their plants!"
-    },
-    {
-      "businessName": "Brooklyn Global",
-      "contactName": "Lisa Futterman",
-      "socialMedia": "https://www.instagram.com/bklynglobal",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "handmade ceramic planters",
-      "dates": [
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "I love plants and most of the ceramic products I make are to display plants!"
-    },
-    {
-      "businessName": "Wild sage Ranch",
-      "contactName": "Stephanie Parmanand",
-      "socialMedia": "https://www.instagram.com/wildsageranch_",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Common to rare orchids \n2 inch varieties from succulents to hoyas \nAlocasia \nMonstera\nPhilodendron \nAlready made terrariums",
-      "dates": [
-        "2026-05-31",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-06-21"
+        "2027-04-25",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10"
       ],
       "spaceType": "two",
-      "bio": "I want to be part of NY Plant Market because it brings together a passionate community of plant lovers, collectors, and small businesses in a way that truly celebrates creativity and connection. As the owner of Wild Sage Ranch, I curate unique houseplants and create custom terrariums that act as living art pieces, and I love sharing that vision with people who appreciate both the aesthetic and wellness benefits of plants. I’m especially drawn to the energy and diversity the market attracts, as it’s not just about selling but about building relationships, connecting with other vendors, and creating memorable experiences for customers. I regularly travel for plant events, so opportunities like this mean a lot to me, and I see NY Plant Market as the perfect space to grow my brand while contributing something fresh and inspiring to the community."
-    },
-    {
-      "businessName": "PlantTheStudio",
-      "contactName": "Koryn",
-      "socialMedia": "https://www.plantthestudio.com/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "growing_media"
-      ],
-      "products": "Tropical plants, variegated alocasia, philodendron, monstera",
-      "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "It looks fun~"
-    },
-    {
-      "businessName": "Shu’s Flower",
-      "contactName": "Shu Liang",
-      "socialMedia": "https://shusflower.com/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "garden",
-        "accessories"
-      ],
-      "products": "Alocasia, monstera , philodendron, some rare succulents",
-      "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I want to share my growing experience with plant lovers."
-    },
-    {
-      "businessName": "Thebasements LLC",
-      "contactName": "Lucas Lu",
-      "socialMedia": "https://www.thebasements.com/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories",
-        "growing_media"
-      ],
-      "products": "Aroids and plant accessories",
-      "dates": [
-        "2026-05-31"
-      ],
-      "spaceType": "two",
-      "bio": "Be more active with local communities"
-    },
-    {
-      "businessName": "The Draper Baker",
-      "contactName": "Charliee Draper",
-      "socialMedia": "@Thedraperbaker",
-      "website": "",
-      "categories": [
-        "food_bev"
-      ],
-      "products": "Classic size cookies and 6oz layered cookie jars",
-      "dates": [
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18",
-        "2026-05-31"
-      ],
-      "spaceType": "one",
-      "bio": "We’d love the opportunity to be a vendor at your plant event because it combines two things we genuinely love: plants and community. My wife has a real passion for plants and has attended many plant events, which inspired us to bring our cookie business into a space she already enjoys and supports. We’ve noticed that guests often spend hours shopping, browsing, and socializing at these events, and having quality desserts or snacks available adds to the overall experience. Our brand focuses on thoughtful, high-quality desserts with a clean and welcoming presentation, and we believe our setup would complement the event perfectly while giving guests something sweet to enjoy during their visit."
-    },
-    {
-      "businessName": "Leila's Plants",
-      "contactName": "Mariel Acevedo",
-      "socialMedia": "www.instagram.com/leilasplants",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "We usually curate a large variety of common and uncommon (not rare) plants such as, Dracaena, Aglaonema, Monstera, Philodendron, Peperomia, Trafescantia, Maranta, Calathea/Goeppertia, Begonia, Alocasia, Epipremnum/Pothos, Ficus, Anthurium, Money Tree, Snake Plant, Spider Plant, Umbrella Tree, Succulents, Cacti, Fern, Palm, Scindapsus, African Violet, Spathyphyllum, Bird of Paradie, String of Things (pearls, bananas, spaces, hearts), Zamioculcas, Pilea, Sansevieria, Yacca Tree, Crassula Ovata, Euphorbia, Haworthia, Ctenanthe, Opuntia, Codiaeum, Anthurium.",
-      "dates": [
-        "2026-06-21",
-        "2026-05-31",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "We have been doing pop-ups for 5 years with a variety of businesses, but we have always wanted to find a community with other plant-related businesses. The NY Plant Market seems like a fun and welcoming space to find our community."
+      "bio": "had a great time last year and loved the opportunity to get to know more people in the local plant community!"
     },
     {
       "businessName": "Odd Botany",
       "contactName": "Bex Claire Hamell",
-      "socialMedia": "www.instagram.com/odd.botany",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "growing_media"
-      ],
-      "products": "Certified nursery located in Philly specializing in species begonias, gesneriads, orchids with interesting foliage, Melastomataceae, Pinguicula, iridescent plants, terrarium plants, and terrarium supplies. I strive to offer beautifully grown rare plants at accessible prices, with most items priced between $15 and $35. The majority of plants I offer are propagated from my personal collection.",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "My friend Aaron told me you were looking for more vendors for July! But seriously I just really like vending at plant events where I can talk to like-minded plant nerds, and help match people with the perfect plant for their interests and conditions."
-    },
-    {
-      "businessName": "Tea and Milk & Matcha Reserve",
-      "contactName": "Mathew Wong",
-      "socialMedia": "www.instagram.com/teaandmilkny",
-      "website": "",
-      "categories": [
-        "other"
-      ],
-      "products": "Matcha tea lattes and bubble tea",
-      "dates": [
-        "2026-06-21"
-      ],
-      "spaceType": "two",
-      "bio": "We would love to quench the thirst of all the vendors and market go-ers!"
-    },
-    {
-      "businessName": "The Propagation Palace",
-      "contactName": "Alexis Monaco",
-      "socialMedia": "https://www.instagram.com/thepropagationpalace/",
+      "socialMedia": "Instagram - @odd.botany",
       "website": "",
       "categories": [
         "houseplants",
         "kits"
       ],
-      "products": "handmade ‘PROP’D Plant magnets, DIY on site terrariums and take home kits, variegated strings of things, variegated houseplants, succulents, cactus",
+      "products": "Begonias (species & hybrids), Gesneriads, Amorphophallus, Pinguicula, jewel orchids, jungle cacti, Melastomataceae, Hoyas/Dischidia, other miniature terrarium and house plants. The vast majority of my stock is propagated and grown by me.",
       "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-10-18",
-        "2026-08-23"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "two",
-      "bio": "Plant markets are where my kind of people reside! I love making new friends and sharing the love of plants with our community. I run my business out of my apartment in New York so markets like this is what makes my small business world go round! I’d love to be apart of it in any capaticity you’d have me!"
+      "bio": "I had such a great time last year!"
     },
     {
-      "businessName": "IRUSU creation",
-      "contactName": "LIZETH CASTIBLANCO",
-      "socialMedia": "https://irusucreation.com/",
+      "businessName": "Fair Orchids",
+      "contactName": "Kim Feddersen",
+      "socialMedia": "www.fairorchids.us    &   www.cliviaminiata.us",
       "website": "",
       "categories": [
-        "herbal"
+        "houseplants"
       ],
-      "products": "Functional pieces crafted from real flowers\ncoastes\ntrays \nsoft trays",
+      "products": "Orchids,  Clivia  &  Hoya",
       "dates": [
-        "2026-07-19",
-        "2026-05-31",
-        "2026-08-23",
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
-      "spaceType": "one",
-      "bio": "webside"
+      "spaceType": "two",
+      "bio": "The NYPM visitors are plant people; there is no place else where we get in front of this many potential customers in such a short time.  \nThe NYPM season is a good extension of the orchid show season, which generally ends in April."
     },
     {
-      "businessName": "Studio Humelim",
-      "contactName": "Laura Smith",
-      "socialMedia": "@studiohumelim",
+      "businessName": "Mark Womack Pottery",
+      "contactName": "Mark Womack",
+      "socialMedia": "@markwomackpottery",
       "website": "",
       "categories": [
+        "accessories"
+      ],
+      "products": "Planters, mostly for succulents",
+      "dates": [
+        "2027-08-08",
+        "2027-08-29"
+      ],
+      "spaceType": "two",
+      "bio": "My experience from last year was great."
+    },
+    {
+      "businessName": "Elevated Succulents",
+      "contactName": "Paula Puia",
+      "socialMedia": "www.elevatedsucculents.com",
+      "website": "",
+      "categories": [
+        "houseplants",
         "garden"
       ],
-      "products": "I have over 50 varieties of native plants that I can bring, and I’m always bringing new species into stock.",
+      "products": "Succulent plants",
       "dates": [
-        "2026-06-21"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10"
+      ],
+      "spaceType": "two",
+      "bio": "Yes"
+    },
+    {
+      "businessName": "Garden of Grace by Plantae Val",
+      "contactName": "Valerie Smith",
+      "socialMedia": "https://www.instagram.com/plantae_val21",
+      "website": "",
+      "categories": [
+        "houseplants"
+      ],
+      "products": "Common and Rare Hoya and Alocasia, some Aroids",
+      "dates": [
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-10-10"
+      ],
+      "spaceType": "two",
+      "bio": "I participated last year and had a wonderful experience and made great connections, would love the opportunity to join the market again."
+    },
+    {
+      "businessName": "Gan's Drosera Garden",
+      "contactName": "Jason Gan",
+      "socialMedia": "@gansdroseragarden (Instagram)",
+      "website": "",
+      "categories": [
+        "houseplants"
+      ],
+      "products": "I specialize in sundews (with some pinguicula) -- all of mine are home-grown and either seed grown or propagated by root/leaf. Some species I have:\n\nDrosera capensis varieties (Hercules, peppermint, etc)\nDrosera adelae\nDrosera graomogolensis\nDrosera spiralis\nDrosera binata\nDrosera andromeda\nDrosera regia\nPinguicula razzberry blonde\nPinguicula gigantea\nPinguicula moranensis",
+      "dates": [
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "one",
-      "bio": "There’s a real lack of availability of native plants in the city, and so much interest. My Bed Stuy shop gets mobbed whenever we’re open, and I would love to expand to other locations!"
+      "bio": "I love plants and want to spread my interest/passion for them; the NYC plant market is a great opportunity to share my interest while getting to know other plant lovers in the community!"
+    },
+    {
+      "businessName": "Dre Under the Leaves",
+      "contactName": "Adreanna Halliman",
+      "socialMedia": "Catch @DreUnderTheLeaves live on Palmstreet. Discover curated plants, plus unique green finds in real time. https://palmstreet.app/u/DreUnderTheLeaves?pr=fPiFEVVw",
+      "website": "",
+      "categories": [
+        "houseplants"
+      ],
+      "products": "Hoya, Anthurium and Begonias",
+      "dates": [
+        "2027-04-25",
+        "2027-05-30",
+        "2027-07-18",
+        "2027-08-29",
+        "2027-09-19"
+      ],
+      "spaceType": "one",
+      "bio": "I participated last year and it was a great way to build community, get my brand out there and also share plants at more affordable rates!"
+    },
+    {
+      "businessName": "Material Intent Ceramics by Charlotte Corini",
+      "contactName": "Charlotte Corini",
+      "socialMedia": "www.materialintent.com   @charlottecorini",
+      "website": "",
+      "categories": [
+        "accessories"
+      ],
+      "products": "I create one of the kind planters",
+      "dates": [
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
+      ],
+      "spaceType": "one",
+      "bio": "They are my peeps  they understand and like the features of my planters"
+    },
+    {
+      "businessName": "Not Your Average Sansevieria",
+      "contactName": "Leslie Patton",
+      "socialMedia": "https://www.facebook.com/lottaluvdesigns",
+      "website": "",
+      "categories": [
+        "houseplants",
+        "accessories"
+      ],
+      "products": "Sansevieria, body pots",
+      "dates": [
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29"
+      ],
+      "spaceType": "two",
+      "bio": "We loved the event last year and would be happy to vend with NYC Plant Market Again."
     },
     {
       "businessName": "JuliaofQueens",
@@ -1081,140 +568,136 @@
       "categories": [
         "houseplants"
       ],
-      "products": "hoyas, philodendrons, mostly aroids",
+      "products": "hoyas, tropical plants",
       "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "one",
-      "bio": "It's yet another fun way to share plant love in the city."
+      "bio": "To share plant love with fellow new yorkers."
     },
     {
-      "businessName": "Greenus and Species Botanicals",
-      "contactName": "Joseph Krobot",
-      "socialMedia": "none yet , just opened a month ago",
-      "website": "",
-      "categories": [
-        "garden"
-      ],
-      "products": "Cold Hardy Cut Flower Annuals, Warm loving Cut Flower annuals and Biennials  and Natives grown from seed.",
-      "dates": [
-        "2026-05-31",
-        "2026-08-23"
-      ],
-      "spaceType": "two",
-      "bio": "To get my new business out of the growhouse and into the lives of peoole who appreciate plants grown from seed with love and care. And to meet other plant nerds ofcourse !"
-    },
-    {
-      "businessName": "Florev",
-      "contactName": "Tiago Estrada",
-      "socialMedia": "http://Florevive.com",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Biodegradable, natural hydration product",
-      "dates": [
-        "2026-05-31",
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Love plants, I'm a New Yorker"
-    },
-    {
-      "businessName": "Jungle Flora",
-      "contactName": "Daniel Kopulos",
-      "socialMedia": "",
+      "businessName": "KickingDirt ExoticPlants",
+      "contactName": "Ungkun C",
+      "socialMedia": "kicking.dirt",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Philodendron, Alocasia, others",
+      "products": "Rare and Collectable Houseplants",
       "dates": [
-        "2026-06-21",
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
+        "2027-05-16",
+        "2027-07-18",
+        "2027-08-29",
+        "2027-10-10"
       ],
-      "spaceType": "one",
-      "bio": "Have many pants to share and to connect with others in the community"
+      "spaceType": "two",
+      "bio": "Same as last year"
     },
     {
-      "businessName": "Host Plant Seeds",
-      "contactName": "Geneva Wirth",
-      "socialMedia": "@hostplant on instagram",
+      "businessName": "The Propagation Palace LLC",
+      "contactName": "Alexis Monaco",
+      "socialMedia": "https://www.instagram.com/thepropagationpalace?dmpr=Mm84cDF6anN3emds&utm_source=qr",
       "website": "",
       "categories": [
-        "garden"
+        "houseplants",
+        "kits"
       ],
-      "products": "I have about 20 species for sale \nMonarda fistulosa\nRudbeckia subtomentosa\nAquilegia canadensis\nAsclepias tuberosa\nHelenium autumnale\nLobelia siphilitica\nOneothera biennis\nPenstemon digitalis\nPenstemon mix\nSalvia azurea\nScrophularia marilandica\nVernonia fasciculata\nBaptisia australis\nEragrostis spectabilis\nBouteloua curtipendula\nSporobolus heterolopois\nPenstemon pallidus\nThalictrum dasycarpum\nPrairie Cinquefoil\nAgastache foeniculum\nMonarda bradburiana\nRudbeckia subtomentosa\nHeuchera villosa\nSalvia lyrata\nHeliopsis helianthoides",
+      "products": "Houseplants, build your own terrariums, propagation magnets, propagation frames, whatever other second hand goods I can turn into propagation stations / planters (old house phones/ radios)",
       "dates": [
-        "2026-08-23",
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
-      "spaceType": "one",
-      "bio": "Love spreading the love about native plants in NYC!"
+      "spaceType": "two",
+      "bio": "This has been my favorite market by far. The culture & community is unmatched. I always leave with so much gratitude & feeling better than what I came. I’d love to continue my journey vending with the plant market and continue to give back in ways that I can like donating plant’s & sharing supplies. I truly think that this market is the epitome of what the plant community should be like and I love having a small part in that."
     },
     {
-      "businessName": "Suri & Caya Fiber Art Designs",
-      "contactName": "Michelle Fleet",
-      "socialMedia": "https://suriandcaya.com/",
+      "businessName": "Houseplant Menageries",
+      "contactName": "Enzo B",
+      "socialMedia": "https://houseplantmenageri.wixsite.com/my-site-5         @houseplantmenageries      @alonelyfurry",
+      "website": "",
+      "categories": [
+        "houseplants",
+        "garden",
+        "accessories",
+        "growing_media",
+        "kits"
+      ],
+      "products": "mainly aroids including anthurium, monstera, philodendron, caladium, and amorphophallus as well as some arid plants. I also sell soil, plant eccessories, and garden items including seeds, plants, and fruits by donation for my non-profit farm stand.",
+      "dates": [
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10"
+      ],
+      "spaceType": "one",
+      "bio": "I enjoyed the events I attended last year, and I would like to continue growing my business as long as I'm still in high school. I look forward to being a part of this community for seasons to come."
+    },
+    {
+      "businessName": "Host Plant",
+      "contactName": "Geneva Wirth",
+      "socialMedia": "Www.host-plant.com",
+      "website": "",
+      "categories": [
+        "other"
+      ],
+      "products": "Native plant seeds and native plants for outdoor planting only",
+      "dates": [
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-10-10",
+        "2027-10-31"
+      ],
+      "spaceType": "one",
+      "bio": "Loved the community feel and connecting with fellow plant lovers"
+    },
+    {
+      "businessName": "Ctplantdads",
+      "contactName": "Brandon Larance",
+      "socialMedia": "https://ctplantdads.com/, https://www.instagram.com/ctplantdads/",
       "website": "",
       "categories": [
         "houseplants",
         "accessories"
       ],
-      "products": "Felted vessels and objects for air plants and succulents",
+      "products": "Common and rare houseplants",
       "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
+        "2027-05-16",
+        "2027-05-30",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-10-10",
+        "2027-10-31"
       ],
-      "spaceType": "one",
-      "bio": "I would like  to be part of NYC Plant Market because the event aligns naturally with the values behind Suri & Caya — craftsmanship, nature, and intentional living. My work is rooted in natural fibers and slow handmade processes, and I believe it connects beautifully with a community that appreciates plants, thoughtful design, and calming spaces.\n\nAs a Brooklyn-based artist, I’m also excited by the opportunity to connect with other local creatives and share my work with an audience that values handmade objects and organic materials."
+      "spaceType": "two",
+      "bio": "Ny plant markers is part of my humble beginnings giving me opportunity to be able to share my plants and knowledge to everyone it help me grow and wanted to share more for the new year"
     },
     {
-      "businessName": "Bonsai Bar",
-      "contactName": "Sophie Costanzi ",
-      "socialMedia": "https://bonsaibar.com/",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Dwarf Jade (p. Afra) bonsai/prebonsai, Dwarf umbrella (schefflera) bonsai/prebonsai, mini bonsai, potentially ficus bonsai, bonsai supplies (pots, soil, wires, kits)",
-      "dates": [
-        "2026-07-19",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "We have been doing pop-up bonsai classes in NYC for 3+ years and we want to grow our brand awareness!"
-    },
-    {
-      "businessName": "GOHA",
-      "contactName": "Kieran Collins",
-      "socialMedia": "https://www.gohaplantcare.com/",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Leaf Sweep 4-in-1 Plant Cleaning Tool",
-      "dates": [
-        "2026-10-18",
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "I heard it was great! I am a new small business looking to grow my community and connect with other plant lovers :)"
-    },
-    {
-      "businessName": "Mari Had A Little Plant",
-      "contactName": "Marianne Rocha",
-      "socialMedia": "https://www.instagram.com/mari.had.a.little.plant/",
+      "businessName": "Prop-Shop Plant Supply Co.",
+      "contactName": "Nick Johnson",
+      "socialMedia": "https://www.instagram.com/propshop.plants/",
       "website": "",
       "categories": [
         "houseplants",
@@ -1222,508 +705,163 @@
         "growing_media",
         "kits"
       ],
-      "products": "Cuttings of plants, alocasia pups, some TC plants, corms, 3d printed corm riser, pon mix, fluval- perlite mix, tc acclimation dome",
+      "products": "Custom formulated liquid bio-stimulants (prop-drops, stress tonic, tissue culture tonic, etc.); watering supplies, propagation glassware, aprons, potting supplies.\n\nNew for 2027, I'll be selling rooted cuttings and packaged plant sets (e.g. terrarium starter plants and moss). I will be working towards curating items that aren't already sold by other vendors.\n\nI will also be selling live rare tropicals provided by Sthormy Jungle.",
       "dates": [
-        "2026-07-19",
-        "2026-08-23"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "one",
-      "bio": "I love being part of the plant community. I've met so many amazing and different ppl who all come together for their love of plants. I want to continue to meet people and contribute to the plant community with any knowledge i may have to help another person succeed in their own personal jungle"
+      "bio": "Because it makes selling plant supplies accessible to those that do it as a hobby.\n\nAlso...a note on the tent: I don't have one yet, but I plan to get a 10x10 and should have it before the first market. I don't mind sharing with other vendors!"
     },
     {
-      "businessName": "TERRART NYC",
-      "contactName": "Charly Uzcategui",
-      "socialMedia": "@terrartnyc",
+      "businessName": "New York Cactus & Succulent Society",
+      "contactName": "Nathan Marchack",
+      "socialMedia": "www.nycss.org",
       "website": "",
       "categories": [
         "houseplants",
-        "kits"
-      ],
-      "products": "Terrariums, moss walls, terrarium DIY kit",
-      "dates": [
-        "2026-06-21"
-      ],
-      "spaceType": "one",
-      "bio": "Very excited to be part of this plant matket, as small business this is an opportunity to meet new customers, connect with other plant vendors and bring more greenery to NYC."
-    },
-    {
-      "businessName": "Prop-Shop Plant Supply Co.",
-      "contactName": "Nick Johnson",
-      "socialMedia": "",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Propagation glassware, aprons, snips, watering cans & spray bottles, potting supplies (no substrate...yet)",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I think it's a great market and I want to do some market research for my new company I started because of the NY Plant Market. You guys make it so accessible to do."
-    },
-    {
-      "businessName": "Cozy Plant Mom",
-      "contactName": "Cheree Martin-Chery",
-      "socialMedia": "https://www.instagram.com/cozyplantmom/",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Rooted cuttings, propagated houseplants, tropical foliage plants, Philodendron, Scindapsus, Pothos, Tradescantia, and other indoor plants.",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I want to be part of NY Plant Market because I am passionate about houseplants and plant propagation and would love the opportunity to connect with fellow plant enthusiasts in the NYC community. As a new small plant business, Cozy Plant Mom focuses on sharing rooted cuttings, propagated plants, and the joy of growing indoor plants. I am excited to learn from other vendors, meet customers, and contribute to the welcoming plant community that NY Plant Market has created."
-    },
-    {
-      "businessName": "Houseplant Menageries",
-      "contactName": "Enzo Baeta",
-      "socialMedia": "Https://instagram.com/houseplantmenageries",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Mostly uncommon tropical plants, some very unique. Lots from or in tissue culture and project plants (ugly ducklings)",
-      "dates": [
-        "2026-07-19"
-      ],
-      "spaceType": "one",
-      "bio": "I've heard good things about it from fellow vendors at other events, and I have been wanting to spread my reach. It's my understanding that there's a lot of nice people going to this event."
-    },
-    {
-      "businessName": "Elevated Succulents",
-      "contactName": "Paula Puia",
-      "socialMedia": "https://www.elevatedsucculents.com/",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "kits"
-      ],
-      "products": "All types of succulent plants",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "Offer various succulents from around the world we import"
-    },
-    {
-      "businessName": "Annie's Jungle Shop",
-      "contactName": "Anna Castro",
-      "socialMedia": "https://www.instagram.com/anniesjungleshop",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "growing_media"
-      ],
-      "products": "Philodendron, alocasia, scindapsus (rare)",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Local and its nyc"
-    },
-    {
-      "businessName": "Plant and Play Co.",
-      "contactName": "Danielle Varon",
-      "socialMedia": "https://www.instagram.com/plantandplayco",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Several succulents (mainly) and other house plants arrangements with upcycled china and glassware. We also have plant stickers, t-shirts and jewelry but if not allowed we would focus solely on the arrangements.",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "We are a new small family business, nature and plant lovers trying to grow our business as well as to get visibility, and NY plant market seems to be the perfect place for us."
-    },
-    {
-      "businessName": "Hudson Vally Branch Begonia Society",
-      "contactName": "Aaron Pecson",
-      "socialMedia": "https://www.hvbegonia.org/",
-      "website": "",
-      "categories": [
+        "accessories",
         "society"
       ],
-      "products": "Begonias",
+      "products": "Various cactus and succulent plants grown from seed in NYC or from members' collections. The genera include: haworthia, agave, aloe, crassula, euphorbia, pachypodium, mammillaria, ariocarpus, astrophytum, gymnocalycium, pseudolithos, sarcocaulon, lithops, copiapoa, and many more!",
       "dates": [
-        "2026-07-19"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
-      "spaceType": "community",
-      "bio": "to find new members for our society"
+      "spaceType": "two",
+      "bio": "It was a wonderful experience last year and we look forward to participating again this year. We want to provide more locally grown cacti & succulents to the greater plant community and increase interest in growing these plants."
     },
     {
-      "businessName": "Whitney the Artist",
-      "contactName": "Whitney Johnson",
-      "socialMedia": "https://www.instagram.com/whitneytheartist",
-      "website": "",
-      "categories": [
-        "other"
-      ],
-      "products": "Art Prints, Magnets, bookmarks, greeting cards",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "Whitney the Artist is a creative studio specializing in original artwork, prints, and thoughtfully designed stationery. Inspired by women of color, peaceful everyday moments, and the beauty of plants, each piece is created to feel warm, personal, and intentional. Through mediums like oil painting, lino block printing, and digital art, the work celebrates softness, self-expression, and spaces of joy."
-    },
-    {
-      "businessName": "The Moo’s Design, LLC",
-      "contactName": "Ampapatshara Kudeesrisopa",
-      "socialMedia": "www.instagram.com/themoo.nyc",
+      "businessName": "Manhattan Botanic Garden",
+      "contactName": "John Verdery",
+      "socialMedia": "Manhattanbotanicgarden.org",
       "website": "",
       "categories": [
         "houseplants",
-        "accessories"
+        "accessories",
+        "society"
       ],
-      "products": "Caudex type of plants. \nHandmade planters by me",
+      "products": "South african succulents, ant plants, pachycaul trees, cacti",
       "dates": [
-        "2026-07-19",
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "one",
-      "bio": "I have a lot of plants that I collect in my apartment, and I would like to let them go to the next owner. And I’d like to show my handmade planters as well. \nThank you and I am looking forward to be a part of NY Plant Market 🙏🏼"
+      "bio": "I love educating the public about plants, and offering them for sale!"
     },
     {
-      "businessName": "Fair Orchids",
-      "contactName": "Kim Feddersen",
-      "socialMedia": "https://fairorchids.us/",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Orchids (primarily non-Phalaenopsis) & Clivia miniata",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "My nursery has no retail presence in the metropolitan area (I sell exclusively at regional orchid shows & orchid society meetings).  In the absence of a NYC orchid show, this seems like a natural opportunity to become better known in the market."
-    },
-    {
-      "businessName": "Kazeramics",
-      "contactName": "Brian Kazakoff",
-      "socialMedia": "https://www.instagram.com/kazeramics_?utm_source=qr",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Ceramic planters",
-      "dates": [
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "I’m a houseplant enthusiast and collector. My love for plants got me into starting pottery over 3 years ago."
-    },
-    {
-      "businessName": "El Pernil Ecuatoriano",
-      "contactName": "Jose Rodriguez",
-      "socialMedia": "https://www.instagram.com/elpernilecuatoriano/",
-      "website": "",
-      "categories": [
-        "food_bev"
-      ],
-      "products": "Ecuadorian Pernil",
-      "dates": [
-        "2026-07-19",
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "Nigel invited"
-    },
-    {
-      "businessName": "Matylda's Food",
-      "contactName": "Adam Morkowski",
-      "socialMedia": "https://www.instagram.com/matyldasfood/",
-      "website": "",
-      "categories": [
-        "food_bev"
-      ],
-      "products": "Pierogies, Kielbasa, Zapiekanka",
-      "dates": [
-        "2026-07-19",
-        "2026-10-18"
-      ],
-      "spaceType": "two",
-      "bio": "Nigel invited"
-    },
-    {
-      "businessName": "terrakotta",
-      "contactName": "ALICE CHUNG",
-      "socialMedia": "https://www.instagram.com/fleurgrapher?igsh=MWVud2g2ZGJqNDBwYg%3D%3D&utm_source=qr",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Mostly Cactus and succulents",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I want to experience and be part of NY plant community"
-    },
-    {
-      "businessName": "The Planty Life",
-      "contactName": "Lan Le",
-      "socialMedia": "https://www.instagram.com/the_plantylife?igsh=bWx2d25sbmhuOWZt",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Hoyas",
-      "dates": [
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Share my hoyas with the plant community."
-    },
-    {
-      "businessName": "Printing4Plants",
-      "contactName": "yuting Ji",
-      "socialMedia": "Instagram @Printing4plants",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "I 3D print plant accessories with biodegradable materials, uniquely shaped and custom made. For example, self watering pot of all designs, wall mounted planter with water reservoirs (so no need to take your staghorn fern off the wall every other days), window sill planters, slow dripping water reservoir, plant light stand and cover",
-      "dates": [
-        "2026-08-23"
-      ],
-      "spaceType": "one",
-      "bio": "I’ve been visiting a lot and now I think I can genuinely contribute something unique to others passionates life myself"
-    },
-    {
-      "businessName": "Blue Boy Begonias",
-      "contactName": "Matthew Gershovich",
-      "socialMedia": "",
+      "businessName": "Bonsai Bar",
+      "contactName": "Sophie Costanzi",
+      "socialMedia": "www.bonsaibar.com, @bonsaibar_nyc",
       "website": "",
       "categories": [
         "houseplants",
+        "accessories",
         "kits"
       ],
-      "products": "Rare Terrarium Begonias, and mini terrariums",
+      "products": "We sell bonsai trees in various sizes, as well as kits to make your own, and various accessories like shears and fertilizer.",
       "dates": [
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10"
       ],
       "spaceType": "one",
-      "bio": "I have been a plant keeper, specifically focusing on terrarium begonias for years. This past year i began hybridizung and growing rare imported species begonia from seed. In the plabt market for rare terrarium begonia there are a very small handful of sellers that gatekeep these incredible species by super high pay walls. Although I have been selling for quite a while it became my passion to cultivate these rare begonia and bring then to the enthusiasts for more affordable prices!"
+      "bio": "We are looking to expand our footprint and our visibility in the community. We, of course, are also trying to make some money. ;-)"
     },
     {
-      "businessName": "Material Intent Ceramics by Charlotte Corini",
-      "contactName": "Charlotte Corini",
-      "socialMedia": "www.materialintent.com",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "I sell unique hand made planters www.materialintent.com",
-      "dates": [
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I love making planters and have designed them for plant lovers"
-    },
-    {
-      "businessName": "Green Witch Tropicals",
-      "contactName": "Julie Antonio",
-      "socialMedia": "https://www.facebook.com/share/14mFh4CLbRi/?mibextid=wwXIfr",
+      "businessName": "urban plant nyc",
+      "contactName": "brian ruan",
+      "socialMedia": "urban plant nyc",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Focus on rare/uncommon scindapsus, but also other uncommon aroids (monsteras, philos, alocasias, etc)",
+      "products": "ariods common and uncommon house plant",
       "dates": [
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "A friend attended as a vendor and had a great time, and i think it sounds like a fun event and great way to participate in the local plant community"
-    },
-    {
-      "businessName": "Brooklyn Botanicals",
-      "contactName": "Octavius Baccari",
-      "socialMedia": "https://www.instagram.com/brooklynb0tanicals?igsh=ZWd5ZHIzem1nd285",
-      "website": "",
-      "categories": [
-        "kits"
-      ],
-      "products": "https://docs.google.com/document/d/1-F-QHs6H0LdAiLMYDRpygI6YHiIQAlrsDFntxLeXAvA/edit?usp=drivesdk",
-      "dates": [
-        "2026-08-23",
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Yes"
-    },
-    {
-      "businessName": "Cambodia Now",
-      "contactName": "Sokhita Sok",
-      "socialMedia": "https://www.instagram.com/cambodiannow/?hl=en",
-      "website": "",
-      "categories": [
-        "food_bev"
-      ],
-      "products": "Cambodian Food",
-      "dates": [
-        "2026-08-23"
+        "2027-05-16",
+        "2027-06-27",
+        "2027-08-08",
+        "2027-09-19",
+        "2027-10-31"
       ],
       "spaceType": "two",
-      "bio": "Nigel invited."
+      "bio": "We just love being part of the local NYC plant community—meeting fellow plant nerds in person, swapping care tips, and sharing the plants we’re passionate about."
     },
     {
-      "businessName": "Brady’s Plant Co.",
-      "contactName": "Brady Kardos",
-      "socialMedia": "https://linktr.ee/bradysplantco?utm_source=linktree_profile_share&ltsid=2e8140fa-30c6-4ebe-bc76-ffa1335634c2",
+      "businessName": "Wild sage ranch",
+      "contactName": "Stephanie Parmanand",
+      "socialMedia": "Wildsageranch_",
       "website": "",
       "categories": [
         "houseplants"
       ],
-      "products": "Rare monstera, philodendron, and alocasia varieties. Basics like monstera albo/bulbasaur/thai con, but also higher end philodendron and newer cultivars like fire princess, flobe hybrids, orange melano, etc.",
+      "products": "Philodendron, begonias, monstera, succulents, sunflowers, zinnias, dahlias",
       "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I’ve been trying to connect with more people in the plant community. This even looks like the perfect place to build relationships and expand my small business."
-    },
-    {
-      "businessName": "Emergent",
-      "contactName": "Marla Sulmasy",
-      "socialMedia": "Emergentgreenery",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Thailand imports, South American imports, mosaic pots and accessories.  Some crochet jewelry.",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I went to the market this summer and I liked the size and culture.  I love plants and have a lot to sell!"
-    },
-    {
-      "businessName": "Heeart Leaf",
-      "contactName": "Emily Park",
-      "socialMedia": "https://www.instagram.com/heeart_leaf?igsi=MWtxa2V0OGpyNnV4Yg%3D%3D&utm_source=qr",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Mostly rare Hoya species.",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I came to the market today and picked up a few things. You need more Hoya vendors!"
-    },
-    {
-      "businessName": "Prop Corner",
-      "contactName": "Patrick Reyes",
-      "socialMedia": "",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "(Scindapsus, Alocasias, Monsteras) starters",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Sell unique plants, meet plant collectors."
-    },
-    {
-      "businessName": "Ecstatic Revival",
-      "contactName": "Katherine Demby",
-      "socialMedia": "@ecstaticrevival",
-      "website": "",
-      "categories": [
-        "accessories"
-      ],
-      "products": "Plant pots (small, medium, large), vases, flower frogs",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "I'm a local ceramicist living and working in LIC. I handbuild all of my work myself. I have a very unique style and I'd love to share my work with my neighbors and others."
-    },
-    {
-      "businessName": "Therese Flores-Green",
-      "contactName": "Therese Flores-Green",
-      "socialMedia": "",
-      "website": "",
-      "categories": [
-        "houseplants",
-        "accessories"
-      ],
-      "products": "Hoya, succulents, pinguicula",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Because I love it!!!"
-    },
-    {
-      "businessName": "Gan’s Drosera Garden",
-      "contactName": "Jason Gan",
-      "socialMedia": "",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Carnivorous plants — I have been growing sundews locally in NYC and have a few species/varieties for sale (all grown from seed or via root/leaf propagation) -\n\nDrosera Capensis ‘Hercules’\nDrosera Graomogolensis\nDrosera Binata\nDrosera Adelae\nDrosera Regia (seedlings)",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "Would love to share my interest/passion for carnivorous plants, particularly sundews since they’re less known compared to venus flytraps or pitcher plants. I have been growing sundews for several years and have dozens of species in my collection. Right now I am trying to learn more about successful cultivation and propagation of Drosera Magnifica, a recently discovered and obscure species with little to no information available about it."
-    },
-    {
-      "businessName": "Sundew For Sale",
-      "contactName": "Matt Hochberg (Smith on facebook as I like anonymity on the internet)",
-      "socialMedia": "https://www.facebook.com/sundewsforsale",
-      "website": "",
-      "categories": [
-        "houseplants"
-      ],
-      "products": "Specializing in sundews that grow year-round, with some Pinguicula, Heliamphora and other carnivorous plants.",
-      "dates": [
-        "2026-10-18"
-      ],
-      "spaceType": "one",
-      "bio": "to meet cool new plant people and sell off some of my spare plants... to make room for more plants!"
-    },
-    {
-      "businessName": "Enfes",
-      "contactName": "Rachel",
-      "socialMedia": "https://www.instagram.com/enfesnyc/?hl=en",
-      "website": "",
-      "categories": [
-        "food_bev"
-      ],
-      "products": "Turkish food ",
-      "dates": [
-        "2026-10-18"
+        "2027-04-25",
+        "2027-05-16",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-08",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-10",
+        "2027-10-31"
       ],
       "spaceType": "two",
-      "bio": ""
+      "bio": "I enjoy the diversity of people who come together as one to enjoy the plant atmosphere."
+    },
+    {
+      "businessName": "Plant & play co",
+      "contactName": "Joshua Varon",
+      "socialMedia": "@plantandplayco",
+      "website": "",
+      "categories": [
+        "houseplants",
+        "accessories"
+      ],
+      "products": "Cactus, succulents, sarracinea, plant accessories, unique plant finds",
+      "dates": [
+        "2027-04-25",
+        "2027-05-30",
+        "2027-06-27",
+        "2027-07-18",
+        "2027-08-29",
+        "2027-09-19",
+        "2027-10-31"
+      ],
+      "spaceType": "two",
+      "bio": "It’s amazing, the organizer handles business, I want to continue to bring education and unique planta to people."
     }
   ]
 }
